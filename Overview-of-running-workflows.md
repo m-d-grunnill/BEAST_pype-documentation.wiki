@@ -76,14 +76,14 @@ All workflows can be found in the [workflows directory](https://github.com/m-d-g
 
 **As of 21st October 2025**
 Documentation is available for the following workflows:  
-* [Generic Workflow](Generic-Workflow.md): A workflow aimed at running any BEAST 2 XML.
-* [BDSKY Serial Workflow](BDSKY-Serial-Workflow.md): A workflow aimed at running any BEAST 2 BDSKY-Serial XML. This has some specific features surrounding:  
+* [Generic Workflow](https://github.com/m-d-grunnill/BEAST_pype-documentation/wiki/Generic-Workflow): A workflow aimed at running any BEAST 2 XML.
+* [BDSKY Serial Workflow](https://github.com/m-d-grunnill/BEAST_pype-documentation/wiki/BDSKY-Serial-Workflow): A workflow aimed at running any BEAST 2 BDSKY-Serial XML. This has some specific features surrounding:  
   * Priors ($R_t$ and the Origin).
   * Plotting Sampling Proportion, $R_t$, TMRCA and the Origin.
 
 Example data set, template and example parameter ymls are available for:
-* [Generic Comparative Workflow](Generic-Comparative-Workflow.md) A workflow aimed at splitting data, putting subsets of the data into any template BEAST 2 xml, then comparing the different BEAST 2 runs of those subsets. Parameter yml at [parameters/Test-Generic-Comparative_full.yml](https://github.com/m-d-grunnill/BEAST_pype/blob/main/parameters/Test-Generic-Comparative_full.yml).
-* [BDSKY Serial Comparative Workflow](BDSKY-Serial-Comparative-Workflow.md): A workflow aimed at splitting data, putting subsets of the data into any template BEAST 2 BDSKY-serial xml, then comparing the different BEAST 2 runs of those subsets. Parameter yml at [parameters/Test-BDSKY-Serial-Comparative_full.yml](https://github.com/m-d-grunnill/BEAST_pype/blob/main/parameters/Test-BDSKY-Serial-Comparative_full.yml). This has some specific features surrounding:  
+* [Generic Comparative Workflow](https://github.com/m-d-grunnill/BEAST_pype-documentation/wiki/Generic-Comparative-Workflow) A workflow aimed at splitting data, putting subsets of the data into any template BEAST 2 xml, then comparing the different BEAST 2 runs of those subsets. Parameter yml at [parameters/Test-Generic-Comparative_full.yml](https://github.com/m-d-grunnill/BEAST_pype/blob/main/parameters/Test-Generic-Comparative_full.yml).
+* [BDSKY Serial Comparative Workflow](https://github.com/m-d-grunnill/BEAST_pype-documentation/wiki/BDSKY-Serial-Comparative-Workflow): A workflow aimed at splitting data, putting subsets of the data into any template BEAST 2 BDSKY-serial xml, then comparing the different BEAST 2 runs of those subsets. Parameter yml at [parameters/Test-BDSKY-Serial-Comparative_full.yml](https://github.com/m-d-grunnill/BEAST_pype/blob/main/parameters/Test-BDSKY-Serial-Comparative_full.yml). This has some specific features surrounding:  
   * Priors ($R_t$ and the Origin).
   * Plotting Sampling Proportion, $R_t$, TMRCA and the Origin.
   

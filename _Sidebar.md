@@ -1,17 +1,17 @@
 # General
-* [README.md](README.md)
-* [Installation Instructions](Installation-Instructions.md)
+* [Home.md](https://github.com/m-d-grunnill/BEAST_pype-documentation/wiki)
+* [Installation Instructions](https://github.com/m-d-grunnill/BEAST_pype-documentation/wiki/Installation-Instructions)
 # Workflows
-* [Overview of running workflows](Overview-of-running-workflows.md)
+* [Overview of running workflows](https://github.com/m-d-grunnill/BEAST_pype-documentation/wiki/Overview-of-running-workflows)
 ## Guides on specific workflows:
-* [Generic Workflow](Generic-Workflow.md)
-* [BDSKY Serial Workflow](BDSKY-Serial-Workflow.md)
+* [Generic Workflow](https://github.com/m-d-grunnill/BEAST_pype-documentation/wiki/Generic-Workflow)
+* [BDSKY Serial Workflow](https://github.com/m-d-grunnill/BEAST_pype-documentation/wiki/BDSKY-Serial-Workflow)
 ### Comparative Workflows
-* [Generic Comparative Workflow](Generic-Comparative-Workflow.md)
-* [BDSKY Serial Comparative Workflow](BDSKY-Serial-Comparative-Workflow.md)
+* [Generic Comparative Workflow](https://github.com/m-d-grunnill/BEAST_pype-documentation/wiki/Generic-Comparative-Workflow)
+* [BDSKY Serial Comparative Workflow](https://github.com/m-d-grunnill/BEAST_pype-documentation/wiki/BDSKY-Serial-Comparative-Workflow)
 # Troubleshooting
-* [Troubleshooting](Troubleshooting.md)
+* [Troubleshooting](https://github.com/m-d-grunnill/BEAST_pype-documentation/wiki/Troubleshooting)
 # Glossaries
-* [Glossary of Terms](Glossary-of-Terms.md)
+* [Glossary of Terms](https://github.com/m-d-grunnill/BEAST_pype-documentation/wiki/Glossary-of-Terms)
 # APIs
-* [Notebook modules API](Notebook-modules-API.md)
+* [Notebook modules API](https://github.com/m-d-grunnill/BEAST_pype-documentation/wiki/Notebook-modules-API)

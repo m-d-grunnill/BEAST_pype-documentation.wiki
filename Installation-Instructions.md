@@ -30,7 +30,7 @@ cd LOCATION_YOU_CLONED_THE_BEAST_PYPE_REPO_TO
 pip install -e .
 ```
 5. You will need to install BEAST 2 packages for the BEAST that a template BEAST 2 xml uses (see https://www.beast2.org/managing-packages/)
-    The command below demonstrates how to install the BDSKY package used in the [BDSKY Serial Workflow](BDSKY-Serial-Workflow.md):
+    The command below demonstrates how to install the BDSKY package used in the [BDSKY Serial Workflow](https://github.com/m-d-grunnill/BEAST_pype-documentation/wiki/BDSKY-Serial-Workflow):
     ```
     packagemanager -add BDSKY
     ```
