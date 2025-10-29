@@ -1,7 +1,8 @@
 # Objectives  
 - This workflow is intended for use with *any beast 2 xml*.   
 - This workflow **does** segregate or sort data into separate [xml_sets](Glossary-of-Terms.md#xml-set). 
-- Therefore, it **does** use a phase 1 notebook to segregate the sequences and metadata data into [xml_sets](Glossary-of-Terms.md#xml-set) based on [pandas queries](https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.query.html) of the metadata.
+  - Therefore, it **does** use a phase 1 notebook to segregate the sequences and metadata data into [xml_sets](Glossary-of-Terms.md#xml-set) based on [pandas queries](https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.query.html) of the metadata.
+- The final BEAST_pype-Report.ipynb notebook compares results from running BEAST 2 on the different [xml_sets](Glossary-of-Terms.md#xml-set).
 
 ## Phases Used in Workflow
 ![Comparative-workflow.png](image_files/Comparative-workflow.png)
@@ -18,11 +19,11 @@ There are three variations of the Generic workflow that can be run:
 
 **NOTE** in comparative workflows [ready-to-go-xml](Glossary-of-Terms.md#ready-to-go-xml) cannot be used.
 
-For a more detailed overview of the [Generic Comparative workflow notebook](https://github.com/m-d-grunnill/BEAST_pype/blob/main/workflows/Generic-Comparative.ipynb) workflow's parameters see:
+For a more detailed overview of the [Generic Comparative](https://github.com/m-d-grunnill/BEAST_pype/blob/main/workflows/Generic-Comparative.ipynb) workflow's parameters see:
 * The top of [Generic Comparative workflow notebook](https://github.com/m-d-grunnill/BEAST_pype/blob/main/workflows/Generic-Comparative.ipynb)
 * The template parameterization yaml at [parameters/Template_Generic-Comparative.yml](https://github.com/m-d-grunnill/BEAST_pype/blob/main/parameters/Template_Generic-Comparative.yml).
 
-# Running the Generic Workflow
+# Running the Generic Comparative Workflow
 
 ## Setting up a Parameter Yml file  
 Before running the Generic Comparative Workflow you may wish to construct your own Parameter Yaml to parameterize the workflow.
@@ -52,7 +53,7 @@ A template Parameter Yaml has been provided for use with the  [Generic Comparati
 
 Here we demonstrate the workflow outputs via running the example parameterization in [parameters/sbatch_run_examples](https://github.com/m-d-grunnill/BEAST_pype/tree/main/parameters/sbatch_run_examples) and [parameters/locally_run_examples](https://github.com/m-d-grunnill/BEAST_pype/tree/main/parameters/locally_run_examples). Launching any of the workflows with any of the example parameterization demonstrated here will create a directory starting with either `SBATCH-Test-Generic-Comparative_*` or `LOCAL-Test-Generic-Comparative_*` containing a **time stamped** folder (format 'YYYY-MM-DD_hour-min-sec').  
 
-If you [launched a workflow via slurm](Overview-of-running-workflows.md#running-on-hpc-via-sbatch), shortly after the Generic workflow is launched a running copy of [Generic Comparative workflow notebook](https://github.com/m-d-grunnill/BEAST_pype/blob/main/workflows/Generic-Comparative.ipynb)
+If you [launched a workflow via slurm](Overview-of-running-workflows.md#running-on-hpc-via-sbatch), shortly after the Generic Comparative workflow is launched a running copy of [Generic Comparative workflow notebook](https://github.com/m-d-grunnill/BEAST_pype/blob/main/workflows/Generic-Comparative.ipynb)
 should appear in the **time stamped** folder. 
 
 If you [launched a workflow locally via command line](Overview-of-running-workflows.md#running-locally-via-papermill) the
@@ -108,7 +109,7 @@ the slurm jobs running the workflow and BEAST can be checked open using:
    squeue --format="%.18i %.9P %.30j %.8u %.8T %.10M %.9l %.6D %R" --me
 ```
 
-## Variations of the Generic Comparativ Workflow
+## Variations of the Generic Comparative Workflow
 
 There several variations available for running the Generic Workflow.
 
