@@ -65,11 +65,11 @@ A template Parameter Yaml has been provided for use with the  [Generic workflow 
 
 Here we demonstrate the workflow outputs via running the example parameterization in [parameters/sbatch_run_examples](https://github.com/m-d-grunnill/BEAST_pype/tree/main/parameters/sbatch_run_examples) and [parameters/locally_run_examples](https://github.com/m-d-grunnill/BEAST_pype/tree/main/parameters/locally_run_examples). Launching any of the workflows with the example parameterization demonstrated here will create a directory starting with either `SBATCH-Test-Generic_*` or `LOCAL-Test-Generic_*` containing a **time stamped** folder (format 'YYYY-MM-DD_hour-min-sec').  
 
-If you [launched a workflow via slurm](Overview-of-running-workflows.md#running-on-hpc-via-sbatch), shortly after the Generic workflow is 
+If you [launched a workflow using slurm](Overview-of-running-workflows.md#running-on-hpc-via-sbatch), via `sbatch run-workflow.slurm workflows/Generic.ipnyb PATH_TO_PARAMETERS.yml`, shortly after the Generic workflow is 
 launched a running copy of [Generic workflow notebook](https://github.com/m-d-grunnill/BEAST_pype/blob/main/workflows/Generic.ipynb)
 should appear in the **time stamped** folder. 
 
-If you [launched a workflow locally via command line](Overview-of-running-workflows.md#running-locally-via-papermill) the
+If you [launched a workflow locally at command line](Overview-of-running-workflows.md#running-locally-via-papermill), via `papermill run-workflow.slurm workflows/Generic.ipnyb PATH_TO_OUTPUT_NOTEBOOK.ipnyb PATH_TO_PARAMETERS.yml`, the
 running copy of [Generic workflow notebook](https://github.com/m-d-grunnill/BEAST_pype/blob/main/workflows/Generic.ipynb) should appear 
 but be at the path you gave in the argument `PATH_TO_OUTPUT_NOTEBOOK.ipnyb`.
 
