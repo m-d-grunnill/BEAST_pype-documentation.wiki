@@ -4,7 +4,7 @@
 # Workflows
 * [Overview of running workflows](https://github.com/m-d-grunnill/BEAST_pype-documentation/wiki/Overview-of-running-workflows)
 ## Guides on specific workflows:
-###Simple Workflows:
+### Simple Workflows:
 * [Generic Workflow](https://github.com/m-d-grunnill/BEAST_pype-documentation/wiki/Generic-Workflow)
 * [BDSKY Serial Workflow](https://github.com/m-d-grunnill/BEAST_pype-documentation/wiki/BDSKY-Serial-Workflow)
 ### Comparative Workflows
