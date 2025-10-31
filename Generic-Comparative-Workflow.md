@@ -123,6 +123,9 @@ also create the directory `SBATCH-Test-Generic-Comparative_full` if running via 
 
 
 ### Running on a HPC via SBATCH
+> **Note** before using parameters/sbatch_run_examples/Generic-Comparative_full.yml: 
+> If the SLURM schedular on the HPC you are using requires a partition to be named you will have uncommented the line beginning `#'--partition':` and add the name of a partition after the ': '.
+
 To run the full version of [Generic Comparative workflow](https://github.com/m-d-grunnill/BEAST_pype/blob/main/workflows/Generic-Comparative.ipynb) from command line via slurm's `sbatch` enter the following command:
 ```bash
 cd LOCATION_YOU_CLONED_THE_BEAST_PYPE_REPO_TO
@@ -159,6 +162,9 @@ the parameters set in [parameters/sbatch_run_examples/Generic-Comparative_no-ini
 also create the directory `SBATCH-Test-Generic-Comparative_no-initial-tree` if running via sbatch or `Local-Test-Generic-Comparative_no-initial-tree` if running locally. All the outputs from running the workflow will be saved in either of these files.
 
 #### Running on a HPC via SBATCH
+> **Note** before using parameters/sbatch_run_examples/Generic-Comparative_no-initial-tree.yml: 
+> If the SLURM schedular on the HPC you are using requires a partition to be named you will have uncommented the line beginning `#'--partition':` and add the name of a partition after the ': '.
+
 To run the full version of [Generic Comparative workflow](https://github.com/m-d-grunnill/BEAST_pype/blob/main/workflows/Generic-Comparative.ipynb) from command line via slurm's `sbatch` enter the following command:
 ```bash
 cd LOCATION_YOU_CLONED_THE_BEAST_PYPE_REPO_TO

@@ -136,6 +136,9 @@ also create the directory `SBATCH-Test-Generic_full` if running via sbatch or `L
 
 
 ### Running on a HPC via SBATCH
+> **Note** before using parameters/sbatch_run_examples/Generic_full.yml: 
+> If the SLURM schedular on the HPC you are using requires a partition to be named you will have uncommented the line beginning `#'--partition':` and add the name of a partition after the ': '.
+
 To run the full version of [Generic workflow](https://github.com/m-d-grunnill/BEAST_pype/blob/main/workflows/Generic.ipynb) from command line via slurm's `sbatch` enter the following command:
 ```bash
 cd LOCATION_YOU_CLONED_THE_BEAST_PYPE_REPO_TO
@@ -174,6 +177,9 @@ the parameters set in [parameters/sbatch_run_examples/Generic_no-initial-tree.ym
 also create the directory `SBATCH-Test-Generic_no-initial-tree` if running via sbatch or `Local-Test-Generic_no-initial-tree` if running locally. All the outputs from running the workflow will be saved in either of these files.
 
 #### Running on a HPC via SBATCH
+> **Note** before using parameters/sbatch_run_examples/Generic_no-initial-tree.yml: 
+> If the SLURM schedular on the HPC you are using requires a partition to be named you will have uncommented the line beginning `#'--partition':` and add the name of a partition after the ': '.
+> 
 To run the full version of [Generic workflow](https://github.com/m-d-grunnill/BEAST_pype/blob/main/workflows/Generic.ipynb) from command line via slurm's `sbatch` enter the following command:
 ```bash
 cd LOCATION_YOU_CLONED_THE_BEAST_PYPE_REPO_TO
@@ -207,7 +213,7 @@ You may have a BEAST xml that you wish to run directly with the [Generic workflo
 
 ### Modification to Input
 This can be done by adding the variable `ready_to_go_xml` with the path to that BEAST xml in the parameter yml file.  
-See [parameters/sbatch_run_examples/Test-Generic_xml-ready-to-go.yml](https://github.com/m-d-grunnill/BEAST_pype/blob/main/parameters/sbatch_run_examples/Generic_xml-ready-to-go.yml) and [parameters/locally_run_examples/Generic_xml-ready-to-go.yml](https://github.com/m-d-grunnill/BEAST_pype/blob/main/parameters/locally_run_examples/Generic_xml-ready-to-go.yml) for examples. 
+See [parameters/sbatch_run_examples/Generic_xml-ready-to-go.yml](https://github.com/m-d-grunnill/BEAST_pype/blob/main/parameters/sbatch_run_examples/Generic_xml-ready-to-go.yml) and [parameters/locally_run_examples/Generic_xml-ready-to-go.yml](https://github.com/m-d-grunnill/BEAST_pype/blob/main/parameters/locally_run_examples/Generic_xml-ready-to-go.yml) for examples. 
 
 > **REMINDER:** You can alter a copy of `[parameters/Template_Generic.yml](https://github.com/m-d-grunnill/BEAST_pype/blob/main/parameters/Template_Generic.yml) so a [ready-to-go-xml](Glossary-of-Terms.md#ready-to-go-xml) can be used. See [Setting up a parameter yml file](#setting-up-a-parameter-yml-file-) section above.
 
@@ -217,6 +223,9 @@ the parameters set in [parameters/sbatch_run_examples/Generic_xml-ready-to-go.ym
 also create the directory `SBATCH-Test-Generic_xml-ready-to-go` if running via sbatch or `Local-Test-Generic_xml-ready-to-go` if running locally. All the outputs from running the workflow will be saved in either of these files.
 
 #### Running on a HPC via SBATCH
+> **Note** before using parameters/sbatch_run_examples/Generic_xml-ready-to-go.yml: 
+> If the SLURM schedular on the HPC you are using requires a partition to be named you will have uncommented the line beginning `#'--partition':` and add the name of a partition after the ': '.
+
 To run the xml-ready-to-go version of [Generic workflow](https://github.com/m-d-grunnill/BEAST_pype/blob/main/workflows/Generic.ipynb) from command line via slurm's `sbatch` enter the following command:
 ```bash
 cd LOCATION_YOU_CLONED_THE_BEAST_PYPE_REPO_TO
