@@ -33,6 +33,7 @@ pip install -e .
     The command below demonstrates how to install the BDSKY package used in the [BDSKY Serial Workflow](https://github.com/m-d-grunnill/BEAST_pype-documentation/wiki/BDSKY-Serial-Workflow):
     ```
     packagemanager -add BDSKY
+    packagemanager -add BEASTLabs
     ```
 6. For using the widgets (interactive GUI) in Phase-5-Diagnosing_Outputs_and_Generate_Report.ipynb notebook you **MAY** need to run the commands below:
     ```
