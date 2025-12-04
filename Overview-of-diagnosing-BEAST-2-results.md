@@ -1,6 +1,6 @@
 # Overview of Diagnosing BEAST 2 Results
 
-Beast_pype's modules (Phase-5 modules) for diagnosing multiple chains from running BEAST 2 for convergence and producing a report on the resulting merged files can be run independently of running BEAST_pype. The diagnostic notebooks are set up via the following commands:
+Beast_pype's modules for diagnosing multiple BEAST 2 chains, select for convergence and producing a report can be run independently of running BEAST_pype's workflows. The diagnostic notebooks that do this are set up via the following command:
 
 ```bash
 beast_pype diagnose-results REPORT_TEMPLATE PATH-TO-BEAST-2-OUTPUTS

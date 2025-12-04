@@ -1,6 +1,8 @@
 # General
 * [Home.md](https://github.com/m-d-grunnill/BEAST_pype-documentation/wiki)
 * [Installation Instructions](https://github.com/m-d-grunnill/BEAST_pype-documentation/wiki/Installation-Instructions)
+# Diagnosing BEAST 2 Results
+* [Overview of diagnosing BEAST 2 results](https://github.com/m-d-grunnill/BEAST_pype-documentation/wiki/Overview-of-diagnosing-BEAST-2-results)
 # Workflows
 * [Overview of running workflows](https://github.com/m-d-grunnill/BEAST_pype-documentation/wiki/Overview-of-running-workflows)
 ## Guides on specific workflows:
