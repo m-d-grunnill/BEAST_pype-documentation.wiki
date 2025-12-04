@@ -91,13 +91,14 @@ The copy of [Phase-5-Diagnosing-XML-sets-and-Generate-Report.ipynb](https://gith
 Instructions for this are presented in the notebook itself, once all the BEAST runs have finished.
 
 Running will [Phase-5-Diagnosing-XML-sets-and-Generate-Report.ipynb](https://github.com/m-d-grunnill/BEAST_pype/blob/main/src/beast_pype/workflow_modules/Phase-5-Diagnosing-XML-sets-and-Generate-Report.ipynb) will generate:
-* The merged log file 'merged.log' in each of the `beast_outputs` folders.
-* The merged tree file 'merged.trees' in each of the `beast_outputs` folders.
 * The 'outputs_and_reports' folder containing:
+  * A merged log file '*_merged.log' for each of the [xml_sets](Glossary-of-Terms.md#xml-set).
+  * A merged tree file '*_merged.trees' for each of the [xml_sets](Glossary-of-Terms.md#xml-set).
   * 'BEAST_runtimes.csv' a dataframe of the runtimes of BEAST 2 runs (scrapped from BEAST 2 screen output files).
   * The BEAST_pype-Report.ipynb notebook this contains summary figures and statistics of the results from running BEAST_pype.
   * The BEAST_pype-Report.html. This a html version of BEAST_pype-Report.ipynb with the code cells removed.
   * If you are running BEAST_pype on via sbatch the file 'BEAST_slurm_stats.csv' should appear. This is dataframe of various metrics recorded by slurm as it carried out your BEAST runs. 
+  *  A MCC tree file '*_mcc.nexus' for each of the [xml_sets](Glossary-of-Terms.md#xml-set).
 
 ### Checking on Progress
 The progress of the MCMC BEAST 2 chains can be checked via opening the files
@@ -129,7 +130,7 @@ also create the directory `SBATCH-Test-Generic-Comparative_full` if running via 
 To run the full version of [Generic Comparative workflow](https://github.com/m-d-grunnill/BEAST_pype/blob/main/workflows/Generic-Comparative.ipynb) from command line via slurm's `sbatch` enter the following command:
 ```bash
 cd LOCATION_YOU_CLONED_THE_BEAST_PYPE_REPO_TO
-sbatch run-workflow.slurm workflows/Generic-Comparative.ipynb parameters/sbatch_run_examples/Generic-Comparative_full.yml
+sbatch run-workflow.slurm Generic-Comparative parameters/sbatch_run_examples/Generic-Comparative_full.yml
 ```
 
 
@@ -138,7 +139,7 @@ To run the full version of [Generic Comparative workflow notebook](https://githu
 ```bash
 cd LOCATION_YOU_CLONED_THE_BEAST_PYPE_REPO_TO
 conda activate beast_pype
-papermill workflows/Generic-Comparative.ipynb Generic-Comparative.ipynb -f parameters/locally_run_examples/Generic-Comparative_full.yml
+beast_pype run-workflow Generic-Comparative parameters/locally_run_examples/Generic-Comparative_full.yml
 ```
 
 > **NOTE:** if the argument `max_threads` is not given in your parameter yml file when running locally,
@@ -168,7 +169,7 @@ also create the directory `SBATCH-Test-Generic-Comparative_no-initial-tree` if r
 To run the full version of [Generic Comparative workflow](https://github.com/m-d-grunnill/BEAST_pype/blob/main/workflows/Generic-Comparative.ipynb) from command line via slurm's `sbatch` enter the following command:
 ```bash
 cd LOCATION_YOU_CLONED_THE_BEAST_PYPE_REPO_TO
-sbatch run-workflow.slurm workflows/Generic-Comparative.ipynb parameters/sbatch_run_examples/Generic-Comparative_no-initial-tree.yml
+sbatch run-workflow.slurm Generic-Comparative parameters/sbatch_run_examples/Generic-Comparative_no-initial-tree.yml
 ```
 
 #### Running Locally via Papermill
@@ -176,7 +177,7 @@ To run the full version of [Generic Comparative workflow](https://github.com/m-d
 ```bash
 cd LOCATION_YOU_CLONED_THE_BEAST_PYPE_REPO_TO
 conda activate beast_pype
-papermill workflows/Generic-Comparative.ipynb Generic-Comparative.ipynb -f parameters/locally_run_examples/Generic-Comparative_no-initial-tree.yml
+beast_pype run-workflow Generic-Comparative parameters/locally_run_examples/Generic-Comparative_no-initial-tree.yml
 ```
 
 > **NOTE:** if the argument `max_threads` is not given in your parameter yml file when running locally,

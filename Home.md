@@ -43,6 +43,7 @@ To leverage previous work and to standardize runs, there are several template pa
 # Table of Contents
 
 * [Installation Instructions](https://github.com/m-d-grunnill/BEAST_pype-documentation/wiki/Installation-Instructions)
+* [Overview of diagnosing BEAST 2 results](https://github.com/m-d-grunnill/BEAST_pype-documentation/wiki/Overview-of-diagnosing-BEAST-2-results)
 * [Overview of running workflows](https://github.com/m-d-grunnill/BEAST_pype-documentation/wiki/Overview-of-running-workflows)
 * Guides on specific workflows:
   * Simple Workflows:

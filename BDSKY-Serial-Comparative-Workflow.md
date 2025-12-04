@@ -56,7 +56,7 @@ A template Parameter Yaml has been provided for use with the  [BDSKY-Serial Comp
 
 Here we demonstrate the workflow outputs via running the example parameterization in [parameters/sbatch_run_examples](https://github.com/m-d-grunnill/BEAST_pype/tree/main/parameters/sbatch_run_examples) and [parameters/locally_run_examples](https://github.com/m-d-grunnill/BEAST_pype/tree/main/parameters/locally_run_examples). Launching any of the workflows with any of the example parameterization demonstrated here will create a directory starting with either `SBATCH-Test-BDSKY-Serial-Comparative_*` or `LOCAL-Test-BDSKY-Serial-Comparative_*` containing a **time stamped** folder (format 'YYYY-MM-DD_hour-min-sec').  
 
-If you [launched a workflow using slurm](Overview-of-running-workflows.md#running-on-hpc-via-sbatch), via `sbatch run-workflow.slurm workflows/BDSKY-Serial-Comparative.ipynb PATH_TO_PARAMETERS.yml`, shortly after the BDSKY-Serial Comparative workflow is launched a running copy of [BDSKY-Serial Comparative workflow notebook](https://github.com/m-d-grunnill/BEAST_pype/blob/main/workflows/BDSKY-Serial-Comparative.ipynb)
+If you [launched a workflow using slurm](Overview-of-running-workflows.md#running-on-hpc-via-sbatch), via `sbatch run-workflow.slurm BDSKY-Serial-Comparative PATH_TO_PARAMETERS.yml`, shortly after the BDSKY-Serial Comparative workflow is launched a running copy of [BDSKY-Serial Comparative workflow notebook](https://github.com/m-d-grunnill/BEAST_pype/blob/main/workflows/BDSKY-Serial-Comparative.ipynb)
 should appear in the **time stamped** folder. 
 
 If you [launched a workflow locally at command line](Overview-of-running-workflows.md#running-locally-via-papermill), via `papermill run-workflow.slurm workflows/BDSKY-Serial.ipnyb PATH_TO_OUTPUT_NOTEBOOK.ipnyb PATH_TO_PARAMETERS.yml`, the
@@ -92,13 +92,14 @@ The copy of [Phase-5-Diagnosing-XML-sets-and-Generate-Report.ipynb](https://gith
 Instructions for this are presented in the notebook itself, once all the BEAST runs have finished.
 
 Running will [Phase-5-Diagnosing-XML-sets-and-Generate-Report.ipynb](https://github.com/m-d-grunnill/BEAST_pype/blob/main/src/beast_pype/workflow_modules/Phase-5-Diagnosing-XML-sets-and-Generate-Report.ipynb) will generate:
-* The merged log file 'merged.log' in each of the `beast_outputs` folders.
-* The merged tree file 'merged.trees' in each of the `beast_outputs` folders.
 * The 'outputs_and_reports' folder containing:
+  * A merged log file '*_merged.log' for each of the [xml_sets](Glossary-of-Terms.md#xml-set).
+  * A merged tree file '*_merged.trees' for each of the [xml_sets](Glossary-of-Terms.md#xml-set).
   * 'BEAST_runtimes.csv' a dataframe of the runtimes of BEAST 2 runs (scrapped from BEAST 2 screen output files).
   * The BEAST_pype-Report.ipynb notebook this contains summary figures and statistics of the results from running BEAST_pype.
   * The BEAST_pype-Report.html. This a html version of BEAST_pype-Report.ipynb with the code cells removed.
   * If you are running BEAST_pype on via sbatch the file 'BEAST_slurm_stats.csv' should appear. This is dataframe of various metrics recorded by slurm as it carried out your BEAST runs. 
+  *  A MCC tree file '*_mcc.nexus' for each of the [xml_sets](Glossary-of-Terms.md#xml-set).
 
 ### Checking on Progress
 The progress of the MCMC BEAST 2 chains can be checked via opening the files
@@ -130,7 +131,7 @@ also create the directory `SBATCH-Test-BDSKY-Serial-Comparative_full` if running
 To run the full version of [BDSKY-Serial Comparative workflow](https://github.com/m-d-grunnill/BEAST_pype/blob/main/workflows/BDSKY-Serial-Comparative.ipynb) from command line via slurm's `sbatch` enter the following command:
 ```bash
 cd LOCATION_YOU_CLONED_THE_BEAST_PYPE_REPO_TO
-sbatch run-workflow.slurm workflows/BDSKY-Serial-Comparative.ipynb parameters/sbatch_run_examples/BDSKY-Serial-Comparative_full.yml
+sbatch run-workflow.slurm BDSKY-Serial-Comparative parameters/sbatch_run_examples/BDSKY-Serial-Comparative_full.yml
 ```
 
 
@@ -139,7 +140,7 @@ To run the full version of [BDSKY-Serial Comparative workflow notebook](https://
 ```bash
 cd LOCATION_YOU_CLONED_THE_BEAST_PYPE_REPO_TO
 conda activate beast_pype
-papermill workflows/BDSKY-Serial-Comparative.ipynb BDSKY-Serial-Comparative.ipynb -f parameters/locally_run_examples/BDSKY-Serial-Comparative_full.yml
+beast_pype run-workflow BDSKY-Serial-Comparative parameters/locally_run_examples/BDSKY-Serial-Comparative_full.yml
 ```
 
 > **NOTE:** if the argument `max_threads` is not given in your parameter yml file when running locally,
@@ -169,7 +170,7 @@ also create the directory `SBATCH-Test-BDSKY-Serial-Comparative_no-initial-tree`
 To run the full version of [BDSKY-Serial Comparative workflow](https://github.com/m-d-grunnill/BEAST_pype/blob/main/workflows/BDSKY-Serial-Comparative.ipynb) from command line via slurm's `sbatch` enter the following command:
 ```bash
 cd LOCATION_YOU_CLONED_THE_BEAST_PYPE_REPO_TO
-sbatch run-workflow.slurm workflows/BDSKY-Serial-Comparative.ipynb parameters/sbatch_run_examples/BDSKY-Serial-Comparative_no-initial-tree.yml
+sbatch run-workflow.slurm BDSKY-Serial-Comparative parameters/sbatch_run_examples/BDSKY-Serial-Comparative_no-initial-tree.yml
 ```
 
 #### Running Locally via Papermill
@@ -177,7 +178,7 @@ To run the full version of [BDSKY-Serial Comparative workflow](https://github.co
 ```bash
 cd LOCATION_YOU_CLONED_THE_BEAST_PYPE_REPO_TO
 conda activate beast_pype
-papermill workflows/BDSKY-Serial-Comparative.ipynb BDSKY-Serial-Comparative.ipynb -f parameters/locally_run_examples/BDSKY-Serial-Comparative_no-initial-tree.yml
+beast_pype run-workflow BDSKY-Serial-Comparative parameters/locally_run_examples/BDSKY-Serial-Comparative_no-initial-tree.yml
 ```
 
 > **NOTE:** if the argument `max_threads` is not given in your parameter yml file when running locally,

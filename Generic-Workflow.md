@@ -100,13 +100,14 @@ The copy of [Phase-5-Diagnosing-Outputs-and-Generate-Report.ipynb](https://githu
 Instructions for this are presented in the notebook itself, once all the BEAST runs have finished.
 
 Running will [Phase-5-Diagnosing-Outputs-and-Generate-Report.ipynb](https://github.com/m-d-grunnill/BEAST_pype/src/beast_pype/workflow_modules/Phase-5-Diagnosing-Outputs-and-Generate-Report.ipynb) will generate:
-* The merged log file 'merged.log' in the folder `beast_outputs`.
-* The merged tree file 'merged.trees' in the folder `beast_outputs`.
 * The 'outputs_and_reports' folder containing:
+  * The merged log file 'merged.log'.
+  * The merged tree file 'merged.trees'.
   * 'BEAST_runtimes.csv' a dataframe of the runtimes of BEAST 2 runs (scrapped from BEAST 2 screen output files).
   * The BEAST_pype-Report.ipynb notebook this contains summary figures and statistics of the results from running BEAST_pype.
   * The BEAST_pype-Report.html. This a html version of BEAST_pype-Report.ipynb with the code cells removed.
   * If you are running BEAST_pype on via sbatch the file 'BEAST_slurm_stats.csv' should appear. This is dataframe of various metrics recorded by slurm as it carried out your BEAST runs. 
+  * The MCC tree file 'mcc.nexus'.
 
 
 
@@ -142,7 +143,7 @@ also create the directory `SBATCH-Test-Generic_full` if running via sbatch or `L
 To run the full version of [Generic workflow](https://github.com/m-d-grunnill/BEAST_pype/blob/main/workflows/Generic.ipynb) from command line via slurm's `sbatch` enter the following command:
 ```bash
 cd LOCATION_YOU_CLONED_THE_BEAST_PYPE_REPO_TO
-sbatch run-workflow.slurm workflows/Generic.ipynb parameters/sbatch_run_examples/Generic_full.yml
+sbatch run-workflow.slurm Generic parameters/sbatch_run_examples/Generic_full.yml
 ```
 
 
@@ -151,7 +152,7 @@ To run the full version of [Generic workflow](https://github.com/m-d-grunnill/BE
 ```bash
 cd LOCATION_YOU_CLONED_THE_BEAST_PYPE_REPO_TO
 conda activate beast_pype
-papermill workflows/Generic.ipynb Generic.ipynb -f parameters/locally_run_examples/Generic_full.yml
+beast_pype run-workflow Generic parameters/locally_run_examples/Generic_full.yml
 ```
 
 > **NOTE:** if the argument `max_threads` is not given in your parameter yml file when running locally,
@@ -183,7 +184,7 @@ also create the directory `SBATCH-Test-Generic_no-initial-tree` if running via s
 To run the full version of [Generic workflow](https://github.com/m-d-grunnill/BEAST_pype/blob/main/workflows/Generic.ipynb) from command line via slurm's `sbatch` enter the following command:
 ```bash
 cd LOCATION_YOU_CLONED_THE_BEAST_PYPE_REPO_TO
-sbatch run-workflow.slurm workflows/Generic.ipynb parameters/sbatch_run_examples/Generic_no-initial-tree.yml
+sbatch run-workflow.slurm Generic parameters/sbatch_run_examples/Generic_no-initial-tree.yml
 ```
 
 #### Running Locally via Papermill
@@ -191,7 +192,7 @@ To run the full version of [Generic workflow](https://github.com/m-d-grunnill/BE
 ```bash
 cd LOCATION_YOU_CLONED_THE_BEAST_PYPE_REPO_TO
 conda activate beast_pype
-papermill workflows/Generic.ipynb Generic.ipynb -f parameters/locally_run_examples/Generic_no-initial-tree.yml
+beast_pype run-workflow Generic parameters/locally_run_examples/Generic_no-initial-tree.yml
 ```
 
 > **NOTE:** if the argument `max_threads` is not given in your parameter yml file when running locally,
@@ -229,7 +230,7 @@ also create the directory `SBATCH-Test-Generic_xml-ready-to-go` if running via s
 To run the xml-ready-to-go version of [Generic workflow](https://github.com/m-d-grunnill/BEAST_pype/blob/main/workflows/Generic.ipynb) from command line via slurm's `sbatch` enter the following command:
 ```bash
 cd LOCATION_YOU_CLONED_THE_BEAST_PYPE_REPO_TO
-sbatch run-workflow.slurm workflows/Generic.ipynb parameters/sbatch_run_examples/Generic_xml-ready-to-go.yml
+sbatch run-workflow.slurm Generic parameters/sbatch_run_examples/Generic_xml-ready-to-go.yml
 ```
 
 #### Running Locally via Papermill
@@ -237,7 +238,7 @@ To run the xml-ready-to-go version of [Generic workflow](https://github.com/m-d-
 ```bash
 cd LOCATION_YOU_CLONED_THE_BEAST_PYPE_REPO_TO
 conda activate beast_pype
-papermill workflows/Generic.ipynb Generic.ipynb -f parameters/locally_run_examples/Generic_xml-ready-to-go.yml
+beast_pype run-workflow Generic parameters/locally_run_examples/Generic_xml-ready-to-go.yml
 ```
 
 > **NOTE:** if the argument `max_threads` is not given in your parameter yml file when running locally,

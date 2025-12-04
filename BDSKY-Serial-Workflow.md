@@ -104,13 +104,14 @@ The copy of [Phase-5-Diagnosing-Outputs-and-Generate-Report.ipynb](https://githu
 Instructions for this are presented in the notebook itself, once all the BEAST runs have finished.
 
 Running will [Phase-5-Diagnosing-Outputs-and-Generate-Report.ipynb](https://github.com/m-d-grunnill/BEAST_pype/src/beast_pype/workflow_modules/Phase-5-Diagnosing-Outputs-and-Generate-Report.ipynb) will generate:
-* The merged log file 'merged.log' in the folder `beast_outputs`.
-* The merged tree file 'merged.trees' in the folder `beast_outputs`.
 * The 'outputs_and_reports' folder containing:
+  * The merged log file 'merged.log'.
+  * The merged tree file 'merged.trees'.
   * 'BEAST_runtimes.csv' a dataframe of the runtimes of BEAST 2 runs (scrapped from BEAST 2 screen output files).
   * The BEAST_pype-Report.ipynb notebook this contains summary figures and statistics of the results from running BEAST_pype.
   * The BEAST_pype-Report.html. This a html version of BEAST_pype-Report.ipynb with the code cells removed.
   * If you are running BEAST_pype on via sbatch the file 'BEAST_slurm_stats.csv' should appear. This is dataframe of various metrics recorded by slurm as it carried out your BEAST runs. 
+  * The MCC tree file 'mcc.nexus'.
 
 ### Checking on Progress
 The progress of the MCMC BEAST 2 chains can be checked via opening the files
@@ -141,7 +142,7 @@ also create the directory `SBATCH-Test-BDSKY-Serial_full` if running via sbatch 
 To run the full version of [BDSKY-Serial workflow](https://github.com/m-d-grunnill/BEAST_pype/blob/main/workflows/BDSKY-Serial.ipynb) from command line via slurm's `sbatch` enter the following command:
 ```bash
 cd LOCATION_YOU_CLONED_THE_BEAST_PYPE_REPO_TO
-sbatch run-workflow.slurm workflows/BDSKY-Serial.ipynb parameters/sbatch_run_examples/BDSKY-Serial_full.yml
+sbatch run-workflow.slurm BDSKY-Serial parameters/sbatch_run_examples/BDSKY-Serial_full.yml
 ```
 
 #### Running Locally via Papermill
@@ -149,7 +150,7 @@ To run the full version of [BDSKY-Serial workflow](https://github.com/m-d-grunni
 ```bash
 cd LOCATION_YOU_CLONED_THE_BEAST_PYPE_REPO_TO
 conda activate beast_pype
-papermill workflows/BDSKY-Serial.ipynb BDSKY-Serial.ipynb -f parameters/locally_run_examples/BDSKY-Serial_full.yml
+beast_pype run-workflow BDSKY-Serial parameters/locally_run_examples/BDSKY-Serial_full.yml
 ```
 
 > **NOTE:** if the argument `max_threads` is not given in your parameter yml file when running locally,
@@ -180,7 +181,7 @@ also create the directory `SBATCH-Test-BDSKY-Serial_no-initial-tree` if running 
 To run the full version of [BDSKY-Serial workflow](https://github.com/m-d-grunnill/BEAST_pype/blob/main/workflows/BDSKY-Serial.ipynb) from command line via slurm's `sbatch` enter the following command:
 ```bash
 cd LOCATION_YOU_CLONED_THE_BEAST_PYPE_REPO_TO
-sbatch run-workflow.slurm workflows/BDSKY-Serial.ipynb parameters/sbatch_run_examples/BDSKY-Serial_no-initial-tree.yml
+sbatch run-workflow.slurm BDSKY-Serial parameters/sbatch_run_examples/BDSKY-Serial_no-initial-tree.yml
 ```
 
 #### Running Locally via Papermill
@@ -188,7 +189,7 @@ To run the full version of [BDSKY-Serial workflow](https://github.com/m-d-grunni
 ```bash
 cd LOCATION_YOU_CLONED_THE_BEAST_PYPE_REPO_TO
 conda activate beast_pype
-papermill workflows/BDSKY-Serial.ipynb BDSKY-Serial.ipynb -f parameters/locally_run_examples/BDSKY-Serial_no-initial-tree.yml
+beast_pype run-workflow BDSKY-Serial parameters/locally_run_examples/BDSKY-Serial_no-initial-tree.yml
 ```
 
 > **NOTE:** if the argument `max_threads` is not given in your parameter yml file when running locally,
@@ -226,7 +227,7 @@ also create the directory `SBATCH-Test-BDSKY-Serial_xml-ready-to-go` if running 
 To run the xml-ready-to-go version of [BDSKY-Serial workflow](https://github.com/m-d-grunnill/BEAST_pype/blob/main/workflows/BDSKY-Serial.ipynb) from command line via slurm's `sbatch` enter the following command:
 ```bash
 cd LOCATION_YOU_CLONED_THE_BEAST_PYPE_REPO_TO
-sbatch run-workflow.slurm workflows/BDSKY-Serial.ipynb parameters/sbatch_run_examples/BDSKY-Serial_xml-ready-to-go.yml
+sbatch run-workflow.slurm BDSKY-Serial parameters/sbatch_run_examples/BDSKY-Serial_xml-ready-to-go.yml
 ```
 
 #### Running Locally via Papermill
@@ -234,7 +235,7 @@ To run the xml-ready-to-go version of [BDSKY-Serial workflow](https://github.com
 ```bash
 cd LOCATION_YOU_CLONED_THE_BEAST_PYPE_REPO_TO
 conda activate beast_pype
-papermill workflows/BDSKY-Serial.ipynb BDSKY-Serial.ipynb -f parameters/locally_run_examples/BDSKY-Serial_xml-ready-to-go.yml
+beast_pype run-workflow BDSKY-Serial parameters/locally_run_examples/BDSKY-Serial_xml-ready-to-go.yml
 ```
 
 > **NOTE:** if the argument `max_threads` is not given in your parameter yml file when running locally,

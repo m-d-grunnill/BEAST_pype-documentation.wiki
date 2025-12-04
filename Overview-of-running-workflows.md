@@ -1,4 +1,4 @@
-# Overview of Running Workflows]
+# Overview of Running Workflows
 
 BEAST_pype's workflows are currently in the form of jupyter notebooks that are run via
 [papermill](https://papermill.readthedocs.io/en/latest/). Each of these workflows is parameterized by a parameter yml file and runs
@@ -49,8 +49,10 @@ If you have access to an HPC running
 [slurm](https://slurm.schedmd.com/overview.html) beast_pype workflows are 
 launched using Slurm's sbatch via the following form:
 ```bash
-sbatch run-workflow.slurm PATH_TO_WORKFLOW.ipnyb PATH_TO_PARAMETERS.yml
+sbatch run-workflow.slurm NAME_OF_WORKFLOW PATH_TO_PARAMETERS.yml
 ```
+**Note** replace any spaces in the name of the workflow you wish to use with '-'. The
+'.ipnyb' ending is also not needed.
 
 
 ## Running Locally via Papermill
@@ -59,14 +61,16 @@ Alternatively, you can run a BEAST_pype notebook locally from terminal. First
 make sure you are in the beast_pype conda environment (`conda activate beast_pype`) 
 Then you can run a beast_pype workflow via:
 ```bash
-papermill PATH_TO_WORKFLOW.ipnyb PATH_TO_OUTPUT_NOTEBOOK.ipnyb -f PATH_TO_PARAMETERS.yml
+beast_pype run-workflow NAME_OF_WORKFLOW PATH_TO_PARAMETERS.yml
 ```
-**Note** if not specified BEAST_pype will all but one of the CPU cores available when 
+**Notes**:
+* If not specified BEAST_pype will all but one of the CPU cores available when 
 running all the BEAST repeats. The maximum number of cores to use when running the
 BEAST repeats can be set via max_threads in any parameter yml. 
+* Replace any spaces in the name of the workflow you wish to use with '-'. The
+'.ipnyb' ending is also not needed.
 
 Other differences from running via Slurm's `sbatch`:
-* The running copy ot the notebook is saved at `PATH_TO_OUTPUT_NOTEBOOK.ipnyb` not in the time-stamped folder.
 * The use of the notebook [Phase-4-SBATCH-Running-BEAST.ipynb](https://github.com/m-d-grunnill/BEAST_pype/src/beast_pype/workflow_modules/Phase-4-SBATCH-Running-BEAST.ipynb) is replaced with the use of [Phase-4-GNU-Parallel-Running-BEAST.ipynb](https://github.com/m-d-grunnill/BEAST_pype/src/beast_pype/workflow_modules/Phase-4-GNU-Parallel-Running-BEAST.ipynb).
 * With using [Phase-4-GNU-Parallel-Running-BEAST.ipynb](https://github.com/m-d-grunnill/BEAST_pype/src/beast_pype/workflow_modules/Phase-4-GNU-Parallel-Running-BEAST.ipynb) the diagnostic notebook [Phase-5-Diagnosing-Outputs-and-Generate-Report.ipynb](https://github.com/m-d-grunnill/BEAST_pype/src/beast_pype/workflow_modules/Phase-5-Diagnosing-Outputs-and-Generate-Report.ipynb) will appear after all the BEAST runs are completed.
 * As slurm's sbatch is not called when running a workflow this way, so the file BEAST_slurm_stats.csv will not be created.
