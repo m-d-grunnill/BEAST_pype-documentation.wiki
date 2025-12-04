@@ -21,15 +21,15 @@ There are three variations of the BDSKY-Serial workflow that can be run:
     - The date of the divisions between Rt dimensions chosen.
     - Origin prior altered.   
 
-For a more detailed overview of the [BDSKY-Serial Comparative](https://github.com/m-d-grunnill/BEAST_pype/blob/main/workflows/BDSKY-Serial-Comparative.ipynb) workflow's parameters see:
-* The top of [BDSKY-Serial Comparative workflow notebook](https://github.com/m-d-grunnill/BEAST_pype/blob/main/workflows/BDSKY-Serial-Comparative.ipynb)
+For a more detailed overview of the [BDSKY-Serial Comparative](https://github.com/m-d-grunnill/BEAST_pype/tree/main/src/beast_pype/workflows/BDSKY-Serial-Comparative.ipynb) workflow's parameters see:
+* The top of [BDSKY-Serial Comparative workflow notebook](https://github.com/m-d-grunnill/BEAST_pype/tree/main/src/beast_pype/workflows/BDSKY-Serial-Comparative.ipynb)
 * The template parameterization yaml at [parameters/Template_BDSKY-Serial-Comparative.yml](https://github.com/m-d-grunnill/BEAST_pype/blob/main/parameters/Template_BDSKY-Serial-Comparative.yml).
 
 # Running the BDSKY-serial Comparative Workflow
 
 ## Setting up a Parameter Yml file  
 Before running the BDSKY-Serial Comparative Workflow you may wish to construct your own Parameter Yaml to parameterize the workflow.
-A template Parameter Yaml has been provided for use with the  [BDSKY-Serial Comparative workflow notebook](https://github.com/m-d-grunnill/BEAST_pype/blob/main/workflows/BDSKY-Serial-Comparative.ipynb) at 
+A template Parameter Yaml has been provided for use with the  [BDSKY-Serial Comparative workflow notebook](https://github.com/m-d-grunnill/BEAST_pype/tree/main/src/beast_pype/workflows/BDSKY-Serial-Comparative.ipynb) at 
 [parameters/Template_BDSKY-Serial-Comparative.yml](https://github.com/m-d-grunnill/BEAST_pype/blob/main/parameters/Template_BDSKY-Serial-Comparative.yml).
 **Important**: Copy and save the template yml with a different name BEFORE editing. 
 
@@ -56,15 +56,15 @@ A template Parameter Yaml has been provided for use with the  [BDSKY-Serial Comp
 
 Here we demonstrate the workflow outputs via running the example parameterization in [parameters/sbatch_run_examples](https://github.com/m-d-grunnill/BEAST_pype/tree/main/parameters/sbatch_run_examples) and [parameters/locally_run_examples](https://github.com/m-d-grunnill/BEAST_pype/tree/main/parameters/locally_run_examples). Launching any of the workflows with any of the example parameterization demonstrated here will create a directory starting with either `SBATCH-Test-BDSKY-Serial-Comparative_*` or `LOCAL-Test-BDSKY-Serial-Comparative_*` containing a **time stamped** folder (format 'YYYY-MM-DD_hour-min-sec').  
 
-If you [launched a workflow using slurm](Overview-of-running-workflows.md#running-on-hpc-via-sbatch), via `sbatch run-workflow.slurm BDSKY-Serial-Comparative PATH_TO_PARAMETERS.yml`, shortly after the BDSKY-Serial Comparative workflow is launched a running copy of [BDSKY-Serial Comparative workflow notebook](https://github.com/m-d-grunnill/BEAST_pype/blob/main/workflows/BDSKY-Serial-Comparative.ipynb)
+If you [launched a workflow using slurm](Overview-of-running-workflows.md#running-on-hpc-via-sbatch), via `sbatch run-workflow.slurm BDSKY-Serial-Comparative PATH_TO_PARAMETERS.yml`, shortly after the BDSKY-Serial Comparative workflow is launched a running copy of [BDSKY-Serial Comparative workflow notebook](https://github.com/m-d-grunnill/BEAST_pype/tree/main/src/beast_pype/workflows/BDSKY-Serial-Comparative.ipynb)
 should appear in the **time stamped** folder. 
 
 If you [launched a workflow locally at command line](Overview-of-running-workflows.md#running-locally-via-papermill), via `papermill run-workflow.slurm workflows/BDSKY-Serial.ipnyb PATH_TO_OUTPUT_NOTEBOOK.ipnyb PATH_TO_PARAMETERS.yml`, the
-running copy of [BDSKY-Serial Comparative workflow notebook](https://github.com/m-d-grunnill/BEAST_pype/blob/main/workflows/BDSKY-Serial-Comparative.ipynb) should appear 
+running copy of [BDSKY-Serial Comparative workflow notebook](https://github.com/m-d-grunnill/BEAST_pype/tree/main/src/beast_pype/workflows/BDSKY-Serial-Comparative.ipynb) should appear 
 but be at the path you gave in the argument `PATH_TO_OUTPUT_NOTEBOOK.ipnyb`.
 
 The top code cell of this notebook will have a new code cell inserted below which replaces the default parameter values
-in [BDSKY-Serial Comparative workflow notebook](https://github.com/m-d-grunnill/BEAST_pype/blob/main/workflows/BDSKY-Serial-Comparative.ipynb) with the  values specified in your parameterization yml:
+in [BDSKY-Serial Comparative workflow notebook](https://github.com/m-d-grunnill/BEAST_pype/tree/main/src/beast_pype/workflows/BDSKY-Serial-Comparative.ipynb) with the  values specified in your parameterization yml:
 ![top_of_BDSKY-Comparative_part1.png](image_files/top_of_BDSKY-Comparative_part1.png)
 ![top_of_BDSKY-Comparative_part2.png](image_files/top_of_BDSKY-Comparative_part2.png)
 
@@ -128,7 +128,7 @@ also create the directory `SBATCH-Test-BDSKY-Serial-Comparative_full` if running
 > **Note** before using parameters/sbatch_run_examples/BDSKY-Serial-Comparative_full.yml: 
 > If the SLURM schedular on the HPC you are using requires a partition to be named you will have uncommented the line beginning `#'--partition':` and add the name of a partition after the ': '.
 
-To run the full version of [BDSKY-Serial Comparative workflow](https://github.com/m-d-grunnill/BEAST_pype/blob/main/workflows/BDSKY-Serial-Comparative.ipynb) from command line via slurm's `sbatch` enter the following command:
+To run the full version of [BDSKY-Serial Comparative workflow](https://github.com/m-d-grunnill/BEAST_pype/tree/main/src/beast_pype/workflows/BDSKY-Serial-Comparative.ipynb) from command line via slurm's `sbatch` enter the following command:
 ```bash
 cd LOCATION_YOU_CLONED_THE_BEAST_PYPE_REPO_TO
 sbatch run-workflow.slurm BDSKY-Serial-Comparative parameters/sbatch_run_examples/BDSKY-Serial-Comparative_full.yml
@@ -136,7 +136,7 @@ sbatch run-workflow.slurm BDSKY-Serial-Comparative parameters/sbatch_run_example
 
 
 ##### Running Locally via Papermill
-To run the full version of [BDSKY-Serial Comparative workflow notebook](https://github.com/m-d-grunnill/BEAST_pype/blob/main/workflows/BDSKY-Serial-Comparative.ipynb) from command line via papermill enter the following command:
+To run the full version of [BDSKY-Serial Comparative workflow notebook](https://github.com/m-d-grunnill/BEAST_pype/tree/main/src/beast_pype/workflows/BDSKY-Serial-Comparative.ipynb) from command line via papermill enter the following command:
 ```bash
 cd LOCATION_YOU_CLONED_THE_BEAST_PYPE_REPO_TO
 conda activate beast_pype
@@ -151,10 +151,10 @@ beast_pype run-workflow BDSKY-Serial-Comparative parameters/locally_run_examples
 
 ![comparative_workflow_no_init_tree.png](image_files/comparative_workflow_no_init_tree.png)
 
-The full [BDSKY-Serial Comparative workflow](https://github.com/m-d-grunnill/BEAST_pype/blob/main/workflows/BDSKY-Serial-Comparative.ipynb) creates an initial tree using IQTree and TreeTime (in phases 2i and 2ii, respectively) and uses the initial tree in generating a BEAST 2 xml from the template xml. This initial tree does speed up the convergence of MCMC chains when running BEAST 2. However, this is slightly against the spirit of MCMC analysis (see [BEAST 2 documentation](https://www.beast2.org/2014/07/28/all-about-starting-trees)).  For this reason we have created a variation of this workflow that skips building an initial tree and use BEAST 2's initial tree instead.
+The full [BDSKY-Serial Comparative workflow](https://github.com/m-d-grunnill/BEAST_pype/tree/main/src/beast_pype/workflows/BDSKY-Serial-Comparative.ipynb) creates an initial tree using IQTree and TreeTime (in phases 2i and 2ii, respectively) and uses the initial tree in generating a BEAST 2 xml from the template xml. This initial tree does speed up the convergence of MCMC chains when running BEAST 2. However, this is slightly against the spirit of MCMC analysis (see [BEAST 2 documentation](https://www.beast2.org/2014/07/28/all-about-starting-trees)).  For this reason we have created a variation of this workflow that skips building an initial tree and use BEAST 2's initial tree instead.
 
 ### Modification to Input 
-[BDSKY-Serial Comparative workflow](https://github.com/m-d-grunnill/BEAST_pype/blob/main/workflows/BDSKY-Serial-Comparative.ipynb) can skip building the initial tree building phase if the line `use_initial_tree: False` is the parameter yml. See [parameters/sbatch_run_examples/BDSKY-Serial-Comparative_no-initial-tree.yml](https://github.com/m-d-grunnill/BEAST_pype/blob/main/parameters/sbatch_run_examples/BDSKY-Serial-Comparative_no-initial-tree.yml) and [parameters/locally_run_examples/BDSKY-Serial-Comparative_no-initial-tree.yml](https://github.com/m-d-grunnill/BEAST_pype/blob/main/parameters/locally_run_examples/BDSKY-Serial-Comparative_no-initial-tree.yml) for examples. 
+[BDSKY-Serial Comparative workflow](https://github.com/m-d-grunnill/BEAST_pype/tree/main/src/beast_pype/workflows/BDSKY-Serial-Comparative.ipynb) can skip building the initial tree building phase if the line `use_initial_tree: False` is the parameter yml. See [parameters/sbatch_run_examples/BDSKY-Serial-Comparative_no-initial-tree.yml](https://github.com/m-d-grunnill/BEAST_pype/blob/main/parameters/sbatch_run_examples/BDSKY-Serial-Comparative_no-initial-tree.yml) and [parameters/locally_run_examples/BDSKY-Serial-Comparative_no-initial-tree.yml](https://github.com/m-d-grunnill/BEAST_pype/blob/main/parameters/locally_run_examples/BDSKY-Serial-Comparative_no-initial-tree.yml) for examples. 
 
 > **REMINDER:** You can alter a copy of `[parameters/Template_BDSKY-Serial-Comparative.yml](https://github.com/m-d-grunnill/BEAST_pype/blob/main/parameters/Template_BDSKY-Serial-Comparative.yml) so the initial tree building phase can be skipped. See [Setting up a parameter yml file](#setting-up-a-parameter-yml-file-) section above.
 
@@ -167,14 +167,14 @@ also create the directory `SBATCH-Test-BDSKY-Serial-Comparative_no-initial-tree`
 > **Note** before using parameters/sbatch_run_examples/BDSKY-Serial-Comparative_no-initial-tree.yml: 
 > If the SLURM schedular on the HPC you are using requires a partition to be named you will have uncommented the line beginning `#'--partition':` and add the name of a partition after the ': '.
 
-To run the full version of [BDSKY-Serial Comparative workflow](https://github.com/m-d-grunnill/BEAST_pype/blob/main/workflows/BDSKY-Serial-Comparative.ipynb) from command line via slurm's `sbatch` enter the following command:
+To run the full version of [BDSKY-Serial Comparative workflow](https://github.com/m-d-grunnill/BEAST_pype/tree/main/src/beast_pype/workflows/BDSKY-Serial-Comparative.ipynb) from command line via slurm's `sbatch` enter the following command:
 ```bash
 cd LOCATION_YOU_CLONED_THE_BEAST_PYPE_REPO_TO
 sbatch run-workflow.slurm BDSKY-Serial-Comparative parameters/sbatch_run_examples/BDSKY-Serial-Comparative_no-initial-tree.yml
 ```
 
 #### Running Locally via Papermill
-To run the full version of [BDSKY-Serial Comparative workflow](https://github.com/m-d-grunnill/BEAST_pype/blob/main/workflows/BDSKY-Serial-Comparative.ipynb) from command line via papermill enter the following command:
+To run the full version of [BDSKY-Serial Comparative workflow](https://github.com/m-d-grunnill/BEAST_pype/tree/main/src/beast_pype/workflows/BDSKY-Serial-Comparative.ipynb) from command line via papermill enter the following command:
 ```bash
 cd LOCATION_YOU_CLONED_THE_BEAST_PYPE_REPO_TO
 conda activate beast_pype
@@ -186,7 +186,7 @@ beast_pype run-workflow BDSKY-Serial-Comparative parameters/locally_run_examples
 > The number of cores being used at one time depends on the phase of the workflow running.
 
 ### Differences in Outputs
-This variant of the [BDSKY-Serial Comparative workflow](https://github.com/m-d-grunnill/BEAST_pype/blob/main/workflows/BDSKY-Serial-Comparative.ipynb) will then run the in the same manner as the full version but miss Phases 2i and 2ii as such the Phase-2i-IQTree.ipynb.  As such the following will be missing from the [Time Stamped Folder](#time-stamped-folder):
+This variant of the [BDSKY-Serial Comparative workflow](https://github.com/m-d-grunnill/BEAST_pype/tree/main/src/beast_pype/workflows/BDSKY-Serial-Comparative.ipynb) will then run the in the same manner as the full version but miss Phases 2i and 2ii as such the Phase-2i-IQTree.ipynb.  As such the following will be missing from the [Time Stamped Folder](#time-stamped-folder):
 * [Phase-2i-IQTree.ipynb](https://github.com/m-d-grunnill/BEAST_pype/blob/main/src/beast_pype/workflow_modules/Phase-2i-IQTree-Building.ipynb)
 * [Phase-2i-IQTree-Correction.ipynb](https://github.com/m-d-grunnill/BEAST_pype/blob/main/src/beast_pype/workflow_modules/Phase-2i-IQTree-Correction.ipynb) 
 * Within the xml set folders the [Phase-2ii-TreeTime-and-Down-Sampling.ipynb](https://github.com/m-d-grunnill/BEAST_pype/blob/main/src/beast_pype/workflow_modules/Phase-2ii-TreeTime-and-Down-Sampling.ipynb). 
