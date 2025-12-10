@@ -41,6 +41,11 @@ The command for using the Generic report template is:
 ```bash
 beast_pype diagnose-results Generic PATH-TO-BEAST-2-OUTPUTS
 ```
+The Generic report template can calculate TMRCA if given the metadata used in your BEAST 2 analyses.
+To do this append the command above to become:
+```bash
+beast_pype diagnose-results Generic PATH-TO-BEAST-2-OUTPUTS -p metadata_path METADATA-PATH -p collection_date_field COLLECTION-DATE-FIELD
+```
 
 ### BDSKY-Serial
 
@@ -92,6 +97,14 @@ The command for using the Generic report template is:
 ```bash
 beast_pype diagnose-results Generic-Comparative PATH-TO-BEAST-2-OUTPUTS
 ```
+The Generic-Comparative report template can calculate TMRCA if given the metadata used in your BEAST 2 analyses.
+To do this append the command above with a path to a yml file:
+```bash
+beast_pype diagnose-results Generic PATH-TO-BEAST-2-OUTPUTS -f PATH-YML-FILE
+```
+PATH-YML-FILE in this case should contain:
+* metadata_path:  A dictionary with keys being the subdirectories of PATH-TO-BEAST-2-OUTPUTS and values being the paths to the metadata.
+* collection_date_field: The name of the collection date field.
 
 ### BDSKY-Serial-Comparative
 
