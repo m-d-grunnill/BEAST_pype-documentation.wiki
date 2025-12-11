@@ -55,7 +55,7 @@ sbatch run-workflow.slurm NAME_OF_WORKFLOW PATH_TO_PARAMETERS.yml
 '.ipnyb' ending is also not needed.
 
 
-## Running Locally via Papermill
+## Running Locally
 
 Alternatively, you can run a BEAST_pype notebook locally from terminal. First 
 make sure you are in the beast_pype conda environment (`conda activate beast_pype`) 

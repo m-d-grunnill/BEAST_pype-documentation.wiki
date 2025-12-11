@@ -147,8 +147,8 @@ sbatch run-workflow.slurm Generic parameters/sbatch_run_examples/Generic_full.ym
 ```
 
 
-##### Running Locally via Papermill
-To run the full version of [Generic workflow](https://github.com/m-d-grunnill/BEAST_pype/tree/main/src/beast_pype/workflows/Generic.ipynb) from command line via papermill enter the following command:
+##### Running Locally
+To run the full version of [Generic workflow](https://github.com/m-d-grunnill/BEAST_pype/tree/main/src/beast_pype/workflows/Generic.ipynb) from command line enter the following command:
 ```bash
 cd LOCATION_YOU_CLONED_THE_BEAST_PYPE_REPO_TO
 conda activate beast_pype
@@ -187,8 +187,8 @@ cd LOCATION_YOU_CLONED_THE_BEAST_PYPE_REPO_TO
 sbatch run-workflow.slurm Generic parameters/sbatch_run_examples/Generic_no-initial-tree.yml
 ```
 
-#### Running Locally via Papermill
-To run the full version of [Generic workflow](https://github.com/m-d-grunnill/BEAST_pype/tree/main/src/beast_pype/workflows/Generic.ipynb) from command line via papermill enter the following command:
+#### Running Locally
+To run the full version of [Generic workflow](https://github.com/m-d-grunnill/BEAST_pype/tree/main/src/beast_pype/workflows/Generic.ipynb) from command line enter the following command:
 ```bash
 cd LOCATION_YOU_CLONED_THE_BEAST_PYPE_REPO_TO
 conda activate beast_pype
@@ -233,8 +233,8 @@ cd LOCATION_YOU_CLONED_THE_BEAST_PYPE_REPO_TO
 sbatch run-workflow.slurm Generic parameters/sbatch_run_examples/Generic_xml-ready-to-go.yml
 ```
 
-#### Running Locally via Papermill
-To run the xml-ready-to-go version of [Generic workflow](https://github.com/m-d-grunnill/BEAST_pype/tree/main/src/beast_pype/workflows/Generic.ipynb) from command line via papermill enter the following command:
+#### Running Locally
+To run the xml-ready-to-go version of [Generic workflow](https://github.com/m-d-grunnill/BEAST_pype/tree/main/src/beast_pype/workflows/Generic.ipynb) from command line enter the following command:
 ```bash
 cd LOCATION_YOU_CLONED_THE_BEAST_PYPE_REPO_TO
 conda activate beast_pype

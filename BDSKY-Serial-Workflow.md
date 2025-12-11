@@ -145,8 +145,8 @@ cd LOCATION_YOU_CLONED_THE_BEAST_PYPE_REPO_TO
 sbatch run-workflow.slurm BDSKY-Serial parameters/sbatch_run_examples/BDSKY-Serial_full.yml
 ```
 
-#### Running Locally via Papermill
-To run the full version of [BDSKY-Serial workflow](https://github.com/m-d-grunnill/BEAST_pype/tree/main/src/beast_pype/workflows/BDSKY-Serial.ipynb) from command line via papermill enter the following command:
+#### Running Locally
+To run the full version of [BDSKY-Serial workflow](https://github.com/m-d-grunnill/BEAST_pype/tree/main/src/beast_pype/workflows/BDSKY-Serial.ipynb) from command line enter the following command:
 ```bash
 cd LOCATION_YOU_CLONED_THE_BEAST_PYPE_REPO_TO
 conda activate beast_pype
@@ -184,8 +184,8 @@ cd LOCATION_YOU_CLONED_THE_BEAST_PYPE_REPO_TO
 sbatch run-workflow.slurm BDSKY-Serial parameters/sbatch_run_examples/BDSKY-Serial_no-initial-tree.yml
 ```
 
-#### Running Locally via Papermill
-To run the full version of [BDSKY-Serial workflow](https://github.com/m-d-grunnill/BEAST_pype/tree/main/src/beast_pype/workflows/BDSKY-Serial.ipynb) from command line via papermill enter the following command:
+#### Running Locally
+To run the full version of [BDSKY-Serial workflow](https://github.com/m-d-grunnill/BEAST_pype/tree/main/src/beast_pype/workflows/BDSKY-Serial.ipynb) from command line enter the following command:
 ```bash
 cd LOCATION_YOU_CLONED_THE_BEAST_PYPE_REPO_TO
 conda activate beast_pype
@@ -230,8 +230,8 @@ cd LOCATION_YOU_CLONED_THE_BEAST_PYPE_REPO_TO
 sbatch run-workflow.slurm BDSKY-Serial parameters/sbatch_run_examples/BDSKY-Serial_xml-ready-to-go.yml
 ```
 
-#### Running Locally via Papermill
-To run the xml-ready-to-go version of [BDSKY-Serial workflow](https://github.com/m-d-grunnill/BEAST_pype/tree/main/src/beast_pype/workflows/BDSKY-Serial.ipynb) from command line via papermill enter the following command:
+#### Running Locally
+To run the xml-ready-to-go version of [BDSKY-Serial workflow](https://github.com/m-d-grunnill/BEAST_pype/tree/main/src/beast_pype/workflows/BDSKY-Serial.ipynb) from command line enter the following command:
 ```bash
 cd LOCATION_YOU_CLONED_THE_BEAST_PYPE_REPO_TO
 conda activate beast_pype

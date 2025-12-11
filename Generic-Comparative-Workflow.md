@@ -134,8 +134,8 @@ sbatch run-workflow.slurm Generic-Comparative parameters/sbatch_run_examples/Gen
 ```
 
 
-##### Running Locally via Papermill
-To run the full version of [Generic Comparative workflow notebook](https://github.com/m-d-grunnill/BEAST_pype/tree/main/src/beast_pype/workflows/Generic-Comparative.ipynb) from command line via papermill enter the following command:
+##### Running Locally
+To run the full version of [Generic Comparative workflow notebook](https://github.com/m-d-grunnill/BEAST_pype/tree/main/src/beast_pype/workflows/Generic-Comparative.ipynb) from command line enter the following command:
 ```bash
 cd LOCATION_YOU_CLONED_THE_BEAST_PYPE_REPO_TO
 conda activate beast_pype
@@ -172,8 +172,8 @@ cd LOCATION_YOU_CLONED_THE_BEAST_PYPE_REPO_TO
 sbatch run-workflow.slurm Generic-Comparative parameters/sbatch_run_examples/Generic-Comparative_no-initial-tree.yml
 ```
 
-#### Running Locally via Papermill
-To run the full version of [Generic Comparative workflow](https://github.com/m-d-grunnill/BEAST_pype/tree/main/src/beast_pype/workflows/Generic-Comparative.ipynb) from command line via papermill enter the following command:
+#### Running Locally
+To run the full version of [Generic Comparative workflow](https://github.com/m-d-grunnill/BEAST_pype/tree/main/src/beast_pype/workflows/Generic-Comparative.ipynb) from command line enter the following command:
 ```bash
 cd LOCATION_YOU_CLONED_THE_BEAST_PYPE_REPO_TO
 conda activate beast_pype
